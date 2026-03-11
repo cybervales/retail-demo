@@ -1,0 +1,42 @@
+@import url('https://fonts.googleapis.com/css2?family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500&family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600&display=swap');
+
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --bg:           #0D0D10;
+  --surface:      #13131A;
+  --card:         #18181F;
+  --border:       #252530;
+  --border-lit:   #353545;
+
+  --text:         #EEEEF5;
+  --text-dim:     #7A7A90;
+  --text-muted:   #404055;
+
+  --green:        #22C55E;
+  --green-dim:    #16813E;
+  --green-glow:   rgba(34, 197, 94, 0.12);
+  --green-border: rgba(34, 197, 94, 0.3);
+
+  --amber:        #F59E0B;
+  --grey-panel:   #1C1C22;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: 'DM Sans', sans-serif;
+  font-size: 14px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
+
+#root {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
